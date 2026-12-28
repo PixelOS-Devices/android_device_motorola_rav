@@ -134,6 +134,10 @@ vendor/firmware/inxr_Himax_mpfw.bin
 vendor/firmware/inxr_Himax_mpfw.bin:recovery/root/vendor/firmware/inxr_Himax_mpfw.bin
 vendor/firmware/inxr_hx_criteria.csv
 vendor/firmware/inxr_hx_criteria.csv:recovery/root/vendor/firmware/inxr_hx_criteria.csv
+vendor/firmware/novatek_ts_fw.bin
+vendor/firmware/novatek_ts_fw.bin:recovery/root/vendor/firmware/novatek_ts_fw.bin
+vendor/firmware/novatek_ts_mp.bin
+vendor/firmware/novatek_ts_mp.bin:recovery/root/vendor/firmware/novatek_ts_mp.bin
 
 # Thermal configs
 vendor/etc/thermal-engine-rav-NA.conf
