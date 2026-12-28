@@ -1,2 +1,5 @@
 # Camera
+persist.vendor.camera.physical.num=4
 persist.vendor.camera.tof.direct=1
+vendor.camera.aux.packagelist=com.android.settings,com.motorola.camera2,com.motorola.actions
+vendor.camera.aux.packagelist2=com.motorola.ccc
